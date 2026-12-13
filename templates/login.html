@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block title %}تسجيل الدخول{% endblock %}{% block public %}
+<div class="login-wrap"><form class="login-card" method="post"><div class="brand-mark big">▥</div><h2>نظام إدارة الأصول</h2><p class="muted">سجّل الدخول للمتابعة</p>{% with messages=get_flashed_messages(with_categories=true) %}{% for c,m in messages %}<div class="alert error">{{m}}</div>{% endfor %}{% endwith %}
+<label>اسم المستخدم</label><input name="username" required autofocus><label>كلمة المرور</label><input name="password" type="password" required><button class="btn primary full">دخول النظام</button><small class="muted">للتشغيل الأول: admin / Admin@123</small></form></div>{% endblock %}
